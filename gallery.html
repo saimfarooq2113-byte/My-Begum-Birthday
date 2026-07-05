@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Memories ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    background:linear-gradient(135deg,#ff5f9e,#ff8fab,#ffd6e0);
+    overflow:auto;
+}
+
+.gallery-title{
+    text-align:center;
+    margin:40px 0 20px;
+    color:white;
+    font-size:40px;
+}
+
+.gallery{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding-bottom:40px;
+}
+
+.gallery img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:20px;
+    cursor:pointer;
+    transition:.4s;
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+#popup{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.9);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+#popup img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:20px;
+}
+
+.next{
+    display:block;
+    width:260px;
+    margin:40px auto;
+    text-align:center;
+    padding:15px;
+    text-decoration:none;
+    color:white;
+    background:#ff2d75;
+    border-radius:50px;
+    font-size:20px;
+    transition:.3s;
+}
+
+.next:hover{
+    background:white;
+    color:#ff2d75;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 class="gallery-title">
+📸 Our Beautiful Memories ❤️
+</h1>
+
+<div class="gallery">
+
+<img src="WhatsApp Image 2026-07-05 at 10.21.54 PM.jpeg" onclick="openImg(this.src)">
+<img src="pic no 3.jpeg" onclick="openImg(this.src)">
+<img src="pic no 2.jpeg" onclick="openImg(this.src)">
+<img src="9.jpeg" onclick="openImg(this.src)">
+<img src="8.jpeg" onclick="openImg(this.src)">
+<img src="7.jpeg" onclick="openImg(this.src)">
+<img src="6.jpeg" onclick="openImg(this.src)">
+<img src="5.jpeg" onclick="openImg(this.src)">
+<img src="4.jpeg" onclick="openImg(this.src)">
+<img src="12.jpeg" onclick="openImg(this.src)">
+<img src="11.jpeg" onclick="openImg(this.src)">
+<img src="10.jpeg" onclick="openImg(this.src)">
+
+</div>
+
+<a class="next" href="love-letter.html">
+💌 Read My Letter
+</a>
+
+<div id="popup" onclick="closeImg()">
+<img id="bigImage">
+</div>
+
+<script>
+
+function openImg(src){
+
+document.getElementById("popup").style.display="flex";
+
+document.getElementById("bigImage").src=src;
+
+}
+
+function closeImg(){
+
+document.getElementById("popup").style.display="none";
+
+}
+
+</script>
+
+</body>
+</html>

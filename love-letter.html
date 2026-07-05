@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Letter ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    background:linear-gradient(135deg,#ff4d6d,#ff8fa3,#ffd1dc);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+.envelope{
+    position:relative;
+    width:320px;
+    height:200px;
+    background:#ff2d75;
+    cursor:pointer;
+    border-radius:10px;
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+    transition:.5s;
+}
+
+.envelope:before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:0;
+    border-left:160px solid transparent;
+    border-right:160px solid transparent;
+    border-top:120px solid #ff4d6d;
+    transform-origin:top;
+    transition:.5s;
+}
+
+.envelope.open:before{
+    transform:rotateX(180deg);
+}
+
+.letter{
+    position:absolute;
+    top:20px;
+    left:20px;
+    right:20px;
+    bottom:20px;
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    overflow:auto;
+    opacity:0;
+    transform:translateY(20px);
+    transition:.5s;
+}
+
+.envelope.open .letter{
+    opacity:1;
+    transform:translateY(-120px);
+}
+
+.letter h2{
+    color:#ff2d75;
+    margin-bottom:10px;
+}
+
+.letter p{
+    font-size:14px;
+    color:#444;
+    line-height:1.6;
+}
+
+.next{
+    position:absolute;
+    bottom:30px;
+    text-decoration:none;
+    background:white;
+    color:#ff2d75;
+    padding:12px 25px;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="envelope" onclick="openLetter(this)">
+
+<div class="letter">
+<h2>My Love ❤️</h2>
+
+<p>
+Happy Birthday Mrs Saim Farooq ❤️
+
+<br><br>
+
+Happy birthday meri jaan meri zindagi meri doremon I love youuuuuu sooo much hum chahe jitna bhi lart lein moto likin inshAllah humne ek lazmi hona hain GOD bless you moto mn har mushkil waqat mn tere sath hun or akhri sans tak tujh moto se he mhubat karunga or jaldhi jaldhi se dil laga ke pharth or doctor banja take asani hojye mera dil ka bhi ilaj krdeya karna I loveeeee youuuuuuuuuuuu
+
+
+<br><br>
+
+I love youuuu soooooo muuuuucccch meri jawn mera taddy bear❤️
+<br><br>
+
+ummmmmmahhhhh once aginn Happy ka Birthday to youuuu 💕
+</p>
+
+</div>
+
+</div>
+
+<a class="next" href="final-surprise.html">
+🎂 Final Surprise
+</a>
+
+<script>
+
+function openLetter(el){
+    el.classList.toggle("open");
+}
+
+</script>
+
+</body>
+</html>
